@@ -7,7 +7,6 @@
   ![Roblox](https://img.shields.io/badge/ROBLOX-DEVELOPMENT-087FFF?style=for-the-badge&labelColor=080A35&logo=roblox&logoColor=white)
   ![Status](https://img.shields.io/badge/STATUS-BUILDING-087FFF?style=for-the-badge&labelColor=080A35)
 
-  **Making games until one of them accidentally becomes ✨ popular ✨**
 </div>
 
 ## 🎮 Who we are
@@ -21,7 +20,6 @@ Our goal is simple: make games people genuinely want to come back to.
 ## ✦ What we care about
 
 | | |
-| :--- | :--- |
 | 🎮 **Gameplay first** | Fun, rewarding experiences worth exploring. |
 | 🎨 **Creative identity** | Distinctive worlds, playful visuals and thoughtful details. |
 | 🛠️ **Built with care** | Maintainable code, secure systems and smooth performance. |
