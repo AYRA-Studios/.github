@@ -20,6 +20,7 @@ Our goal is simple: make games people genuinely want to come back to.
 ## ✦ What we care about
 
 | | |
+| :--- | :--- |
 | 🎮 **Gameplay first** | Fun, rewarding experiences worth exploring. |
 | 🎨 **Creative identity** | Distinctive worlds, playful visuals and thoughtful details. |
 | 🛠️ **Built with care** | Maintainable code, secure systems and smooth performance. |
